@@ -16,16 +16,16 @@ ShadowsocksR
 Debian / Ubuntu:
 
     apt-get install git
-    git clone https://github.com/shadowsocksr/shadowsocksr.git
+    git clone https://github.com/NuoyeHub/SSRBACKUP.git
 
 CentOS:
 
     yum install git
-    git clone https://github.com/shadowsocksr/shadowsocksr.git
+    git clone https://github.com/NuoyeHub/SSRBACKUP.git
 
 Windows:
 
-    git clone https://github.com/shadowsocksr/shadowsocksr.git  
+    git clone https://github.com/NuoyeHub/SSRBACKUP.git  
 
 ### 安装Python 
 
@@ -40,7 +40,7 @@ CentOS:
 
     bash initcfg.sh
 
-移动到 "~/shadowsocksr/shadowsocks", 打开:
+移动到 "cd ~/SSRBACKUP/shadowsocks", 打开:
 
     python server.py -p 443 -k password -m aes-128-cfb -O auth_aes128_md5 -o tls1.2_ticket_auth_compatible   
 `#说明：-p 端口 -k 密码  -m 加密方式 -O 协议插件 -o 混淆插件,注意协议插件是大写的‘o’`
