@@ -31,7 +31,12 @@ Windows:
 
 CentOS:
 
-    yum -y install python-pip
+    yum -y install python-pip  
+
+Debian/Ubuntu
+
+    apt-get update
+    apt-get install python-pip
 
 ### 配置
 
