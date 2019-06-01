@@ -42,12 +42,12 @@ CentOS:
 
 移动到 "cd ~/SSRBACKUP/shadowsocks", 打开:
 
-    python server.py -p 443 -k password -m aes-128-cfb -O auth_aes128_md5 -o tls1.2_ticket_auth_compatible   
+    python server.py -p 80 -k 1036 -m none -O auth_chain_a -o plain   
 `#说明：-p 端口 -k 密码  -m 加密方式 -O 协议插件 -o 混淆插件,注意协议插件是大写的‘o’`
 
 后台运行
 
-    python server.py -p 443 -k password -m aes-128-cfb -O auth_aes128_md5 -o tls1.2_ticket_auth_compatible -d start
+    python server.py -p 80 -k 1036 -m none -O auth_chain_a -o plain -d start
 
 通过`-h`检查所有选项。
 
